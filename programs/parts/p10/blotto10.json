@@ -1,0 +1,110 @@
+{
+ "part1": {
+  "BMAX": 40,
+  "KMAX": 8,
+  "counts": {
+   "II": 3240,
+   "I": 4290,
+   "III": 216,
+   "IV": 570,
+   "III, C >= B+6": 384
+  },
+  "total": 8700,
+  "seconds": 576
+ },
+ "part2": {
+  "BMAX": 120,
+  "counts": {
+   "four odd-even": 1890,
+   "five odd": 1860,
+   "odd pairs": 60,
+   "four even": 1890,
+   "four odd": 1830,
+   "IV four": 900,
+   "III two": 59,
+   "IV three": 870,
+   "three even": 870,
+   "III four": 57,
+   "three odd": 841,
+   "E-block": 60,
+   "pair block": 60,
+   "odd block": 60
+  },
+  "total": 11307,
+  "seconds": 214
+ },
+ "part3": {
+  "stored": 1860,
+  "in_range": 1504,
+  "per_regime": {
+   "III": 73,
+   "II": 426,
+   "I": 671,
+   "IV": 227,
+   "III, C >= B+6": 107
+  },
+  "recomputed": 497,
+  "AMAX": 40,
+  "K": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "BMAX_in_range": 51,
+  "III_BMAX": 51,
+  "III_K": [
+   3,
+   4,
+   5
+  ],
+  "seconds": 38
+ },
+ "part4": {
+  "certificates": 552,
+  "BMAX": 101,
+  "eps_nonzero": 492,
+  "seconds": 13
+ },
+ "part5": {
+  "certificates": 2352,
+  "BMAX": 201,
+  "heights": {
+   "1": 1780,
+   "2": 302,
+   "3": 118,
+   "4": 58,
+   "5": 35,
+   "6": 26,
+   "7": 11,
+   "8": 11,
+   "9": 11
+  },
+  "most_triples": 99,
+  "lemma13": 1503,
+  "seconds": 91
+ },
+ "part6": {
+  "cases": 126,
+  "BMAX": 600,
+  "largest_B": 599,
+  "beyond_certificates": 102,
+  "seconds": 38
+ },
+ "part7": {
+  "seeds": 2418,
+  "WPL": 40,
+  "full": 529,
+  "NFULL": 50,
+  "steps": 2507,
+  "NSTEP": 160,
+  "gamma": 509,
+  "ramps": 784,
+  "NRAMP": 60,
+  "stored_configs": 2352,
+  "seconds": 127
+ },
+ "seconds": 1097
+}
