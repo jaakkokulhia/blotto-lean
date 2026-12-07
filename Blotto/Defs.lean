@@ -3,11 +3,10 @@ import Mathlib
 /-!
 # The discrete Colonel Blotto game
 
-The paper *The Non-Symmetric Discrete Colonel Blotto Game: the Value in the Unsolved Range and
-Corrections to Published Formulas*, Section 4.  Player A places `A` units and player B places `B`
-units on `K` battlefields: an allocation is a vector of `K` nonnegative integers with sum exactly
-`A` (or `B`), zeros allowed.  A receives `(1/K) ∑ᵢ sgn(xᵢ - yᵢ)` from B, so a tie on a battlefield
-counts 0.
+The paper *The Non-Symmetric Discrete Colonel Blotto Game: The Value in the Unsolved Range*,
+Section 4.  Player A places `A` units and player B places `B` units on `K` battlefields: an
+allocation is a vector of `K` nonnegative integers with sum exactly `A` (or `B`), zeros allowed.
+A receives `(1/K) ∑ᵢ sgn(xᵢ - yᵢ)` from B, so a tie on a battlefield counts 0.
 
 A value claim is stated as a certificate (`IsValue A B K v`): finitely supported mixed strategies
 `ξ` of A and `η` of B such that `ξ` obtains at least `v` against every allocation of B and `η`
